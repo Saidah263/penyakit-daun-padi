@@ -1,7 +1,7 @@
 # Klasifikasi Penyakit Daun Padi dari Fitur Warna, Bentuk, dan Jumlah Bercak
 
 Proyek RBL mata kuliah *Topik Khusus Sains Data Fisika* (FI-4172), ITB.
-Penulis: [isi nama]
+Penulis: Salma Amirah Fathonah, Saidah Nuraini, Marsha Zhalyka Febrianthy
 
 ## Pertanyaan riset
 
